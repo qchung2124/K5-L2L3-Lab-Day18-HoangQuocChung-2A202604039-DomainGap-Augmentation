@@ -1,0 +1,17 @@
+{
+  "note": "Bat augmentation don gian (lat ngang, HSV, scale) tren nen 200 synth de xu ly bong ram.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

@@ -1,0 +1,89 @@
+{
+  "name": "thu4",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Dung augmentation nang cao FDA style transfer va dan them person de cai thien lop person.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "scale": 0.3
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "fda",
+      "paste_person": 2
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 200
+  },
+  "device": "0",
+  "train_seconds": 73,
+  "labels": "64afa9973efa",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 6,
+        "fp": 6,
+        "ap50": 32.8,
+        "recall": 25.0,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 92,
+        "tp": 61,
+        "fp": 17,
+        "ap50": 73.3,
+        "recall": 66.3,
+        "precision": 78.2
+      },
+      "all": {
+        "support": 116,
+        "tp": 67,
+        "fp": 23,
+        "ap50": 53.0,
+        "recall": 57.8,
+        "precision": 74.4
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 97.9
+      }
+    }
+  }
+}

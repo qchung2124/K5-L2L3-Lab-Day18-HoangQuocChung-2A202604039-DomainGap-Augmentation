@@ -1,0 +1,12 @@
+{
+  "note": "Giam so anh mo phong tu 200 xuong 100 de so sanh tac dong cua ty le synth.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

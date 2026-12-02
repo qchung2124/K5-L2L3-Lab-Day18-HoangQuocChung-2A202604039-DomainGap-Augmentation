@@ -1,0 +1,84 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Bat augmentation don gian (lat ngang, HSV, scale) tren nen 200 synth de xu ly bong ram.",
+    "real": 1,
+    "synth": {
+      "count": 200
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "hsv_s": 0.4,
+      "hsv_v": 0.4,
+      "scale": 0.3
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 200,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 72,
+  "labels": "64afa9973efa",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 24,
+        "tp": 7,
+        "fp": 7,
+        "ap50": 36.7,
+        "recall": 29.2,
+        "precision": 50.0
+      },
+      "car": {
+        "support": 92,
+        "tp": 65,
+        "fp": 18,
+        "ap50": 76.2,
+        "recall": 70.7,
+        "precision": 78.3
+      },
+      "all": {
+        "support": 116,
+        "tp": 72,
+        "fp": 25,
+        "ap50": 56.5,
+        "recall": 62.1,
+        "precision": 74.2
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 1,
+        "ap50": 99.6,
+        "recall": 96.2,
+        "precision": 96.2
+      },
+      "car": {
+        "support": 22,
+        "tp": 21,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 95.5,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

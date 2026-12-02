@@ -1,0 +1,22 @@
+{
+  "note": "Dung augmentation nang cao FDA style transfer va dan them person de cai thien lop person.",
+  "real": 1,
+  "synth": {
+    "count": 200
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.3
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
